@@ -2,6 +2,19 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+:root {
+  --color-fondo: #f4f7f4;
+  --color-superficie: #ffffff;
+  --color-primario: #16324f;
+  --color-secundario: #2a9d66;
+  --color-acento: #f4a261;
+  --color-acento-hover: #de7d36;
+  --color-texto: #263238;
+  --color-texto-suave: #607466;
+  --color-borde: #dce6df;
+  --color-header-fin: #1f4d68;
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -11,18 +24,20 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: #9366fa;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
   width: 100vw;
 }
 
 /*estilos del encabezado*/
 
 header{
-    background: linear-gradient(to right, #0af729, #781ff5);
+    background: linear-gradient(135deg, var(--color-primario), var(--color-header-fin));
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 10px;
+    padding: 12px 20px;
+    box-shadow: 0 4px 14px rgba(22, 50, 79, 0.18);
 }
 
 
@@ -35,15 +50,15 @@ header nav {
 
 
 nav a {
-  color: rgb(36, 35, 35);
+  color: #ffffff;
   text-align: center;
   padding: 14px;
   text-decoration: none;
-  
+  font-weight: 500;
 }
 
 nav a:hover {
-  color: rgb(243, 57, 10);
+  color: var(--color-acento);
 }
 
 
@@ -69,15 +84,18 @@ main{
 }
 
 .titulo{
-    border: 3px dashed #72fa66;
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ffffff, #edf7f1);
+    box-shadow: 0 8px 24px rgba(22, 50, 79, 0.08);
     text-align: center;
-
+    margin: 0 20px;
 }
 
 h2{
     font-style: italic;
     font-weight: 500;
-    color: #e5f508f1;
+    color: var(--color-texto-suave);
 }
 
 
@@ -112,16 +130,17 @@ h3{
 }
 
 .box { 
-    
-    max-width: 250px; 
-    max-height: 300px; 
-    width: 200px;
+    max-width: 250px;
+    max-height: 320px;
+    width: 220px;
     height: 300px;
-    padding: 0px; 
-    border-radius: 15px;
-    border: 1vw inset #f38d8d; 
-    margin: auto; 
-    background-color: #59e66c;
+    padding: 0;
+    border-radius: 12px;
+    border: 1px solid var(--color-borde);
+    margin: auto;
+    background-color: var(--color-superficie);
+    box-shadow: 0 8px 20px rgba(22, 50, 79, 0.10);
+    overflow: hidden;
 }
 
 .item{
@@ -138,23 +157,22 @@ h3{
     max-height: 150px;
     text-align: center;
     border-radius: 5px;
-    background-color: #080808;
+    background-color: #edf1ee;
 
 }
 
 .texto{
-
-    border: 2px solid #954df8;
+    border: 0;
     border-radius: 5px;
     margin: 6px;
-
 }
 
 .name{
     text-align: center;
     font-size: 3vh;
     font-weight: 700;
-    background-color: rgb(226, 154, 59);
+    color: var(--color-primario);
+    background-color: #edf7f1;
     border-radius: 3px;
     padding: 5px;
 
@@ -164,8 +182,8 @@ h3{
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: left;
     font-size: 2vh;
-    background-color: rgb(245, 206, 133);
-    color: #141614;
+    background-color: #ffffff;
+    color: var(--color-texto);
     border-radius: 3px;
     height: 110px;
     padding: 5px;
@@ -180,8 +198,9 @@ h3{
 
 .precio{
     padding: 15px;
-    background-color:none;
     font-size: 3vh;
+    color: var(--color-primario);
+    font-weight: 700;
 }
 
 .botoncompra{
@@ -194,7 +213,14 @@ h3{
     height: 50px;
     width: 60px;
     padding: 10px;
-    background-color: yellowgreen;    
+    background-color: var(--color-acento);
+    color: var(--color-primario);
+    border: 0;
+}
+
+.agregaCarrito:hover {
+    background-color: var(--color-acento-hover);
+    color: #ffffff;
 }
 
 .botoncompra .textooculto{
@@ -204,7 +230,7 @@ h3{
     width: 65px;
     height: auto;
 
-    color: rgb(34, 34, 255);
+    color: var(--color-primario);
     font-size:x-small;
     margin: 1px;
     padding: 1px;
@@ -220,8 +246,9 @@ h3{
 /*estilo del video*/
 
 .video{
-    border: 2px solid #59e66c;
-    background-color: #c424f54b;
+    border: 1px solid var(--color-borde);
+    background-color: var(--color-primario);
+    border-radius: 12px;
     margin-top: 50px;
     margin-bottom: 0px;
   
@@ -244,8 +271,8 @@ footer{
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
-    border-bottom: 2px solid #97801b;
-    background: linear-gradient(to right, #0af729, #781ff5);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    background: linear-gradient(135deg, var(--color-primario), var(--color-header-fin));
     align-items: top;
     width: 100%;
 }
@@ -281,13 +308,13 @@ footer{
     list-style-type: none;
     margin-top:5px;
     border-radius: 5px;
-    background-color: #080808;
+    background-color: rgba(255, 255, 255, 0.10);
     padding: 15px;
     margin-bottom: 5px;
 }
 
 .redes ul li a{
-    color: #34f80d;
+    color: #ffffff;
 }
 
 
@@ -306,7 +333,7 @@ footer{
 .otroslinks{
     display: flex;
     flex-direction: column;
-    color: #0af729;
+    color: #ffffff;
     margin-left: 20px;
 }
 
@@ -328,7 +355,7 @@ footer{
     justify-content: center;
     padding: 5px;
     font-style: oblique;
-    color: #0af729;
+    color: #ffffff;
     text-decoration: none;
 }
 
@@ -342,15 +369,15 @@ footer{
 
 
 .contactarcreador button{
-    background-color: #61d2f5;
+    background-color: var(--color-acento);
     height: 35px;
     width: 130px;
-    border-style: groove;
+    border: 0;
 }
 
 a{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    color: rgb(0, 60, 255);
+    color: var(--color-secundario);
     text-decoration: none;
 }
 
@@ -367,7 +394,7 @@ button{
 /* Condicion especial para feader con dispositivos de menos de 769px*/
 
 header{
-    background: linear-gradient(to right, #0af729, #781ff5);
+    background: linear-gradient(135deg, var(--color-primario), var(--color-header-fin));
     display: flex;
     flex-direction: column;
     padding: 10px;
@@ -382,7 +409,7 @@ header nav {
     }
 
 nav a {
-  color: rgb(36, 35, 35);
+  color: #ffffff;
   text-align: center;
   padding: 2px;
   text-decoration: none;
@@ -400,7 +427,7 @@ nav a {
         margin: 0;
         padding: 0;
         overflow: hidden;
-        background: rgb(184, 72, 72);
+        background: var(--color-primario);
 
     }
     .contenedorpie{
@@ -408,8 +435,8 @@ nav a {
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        border-bottom: 2px solid #97801b;
-        background: linear-gradient(to right, #0af729, #781ff5);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        background: linear-gradient(135deg, var(--color-primario), var(--color-header-fin));
     }
 
 
@@ -444,7 +471,7 @@ nav a {
 
     .otroslinks{
         display: flex;
-        color: #0af729;
+        color: #ffffff;
         justify-content:space-between;
         align-items: center;
     }
