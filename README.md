@@ -1,4 +1,4 @@
-# 🏆 Talento Lab — Marketplace de Artículos Deportivos
+# 🏆 Marketplace de Artículos Deportivos
 
 Trabajo integrador final del curso de **HTML, CSS y JavaScript** de **Talento Tech**.
 
